@@ -1,0 +1,17 @@
+# Hasil kompilasi & distribusi Java / NetBeans
+build/
+dist/
+*.class
+*.jar
+!lib/*.jar
+
+# Konfigurasi lokal NetBeans per pengguna
+nbproject/private/
+
+# Data runtime lokal & konfigurasi DB mesin masing-masing
+data/*.ser
+data/*.properties
+
+# File sistem OS
+.DS_Store
+Thumbs.db
